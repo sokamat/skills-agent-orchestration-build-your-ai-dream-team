@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "name": "Community Onboarding",
+      "owner": "Alex Rivera",
+      "status": "Active",
+      "recentActivity": "Updated the welcome guide and opened it for contributor review.",
+      "priority": "High"
+    },
+    {
+      "name": "Docs Refresh",
+      "owner": "Jamie Chen",
+      "status": "Active",
+      "recentActivity": "Finished the navigation draft and is gathering feedback from maintainers.",
+      "priority": "Medium"
+    },
+    {
+      "name": "Accessibility Sweep",
+      "owner": "Morgan Lee",
+      "status": "Planning",
+      "recentActivity": "Collected the first round of keyboard and contrast audit notes.",
+      "priority": "High"
+    },
+    {
+      "name": "Release Readiness",
+      "owner": "Taylor Brooks",
+      "status": "At risk",
+      "recentActivity": "Waiting on the final dependency check before confirming the release window.",
+      "priority": "Urgent"
+    }
+  ]
+}
